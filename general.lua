@@ -1,19 +1,16 @@
 hl.config({
-    input = {
-	touchpad = {disable_while_typing = true}
-    },
     decoration = {
-        rounding_power = 2,
-
         blur = {
-            enabled = false
-        },
-
-        shadow = {
-            enabled = false
-        },
-
-        dim_inactive = false,
-        dim_special = 0
-    },
+            enabled           = false,
+            size              = 10,
+            passes            = 1,
+            new_optimizations = true,
+            xray              = false,
+            noise             = 0.1,
+            contrast          = 1.15,
+            brightness        = 0.9,
+            special           = false,
+            popups            = false,
+        }
+    }
 })
